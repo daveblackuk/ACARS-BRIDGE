@@ -53,6 +53,8 @@ The following information is required when you 1st run the bridge:
 
 Use your Hoppie ID to configure the aircraft’s ACARS options, ***not*** your SayIntentions.AI API key.
 
+## On the Hoppie website under your account, the network affiliation needs to be set on VATSIM;
+
 ## Operation
 
 The bridge will then listen on both networks and forward messages between them. It will inform you of the ATSU callsign to use.
